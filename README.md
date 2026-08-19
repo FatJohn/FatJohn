@@ -1,6 +1,6 @@
 # 👋 Hi, I'm John Shu!
 
-**Senior Software Developer** | Formal Microsoft MVP
+**Senior Software Developer** | Former Microsoft MVP
 
 ---
 
@@ -19,7 +19,7 @@
 
 ## 🏆 Achievements
 
-- **Formal Microsoft MVP**  
+- **Former Microsoft MVP**  
   Recognized by Microsoft for outstanding contributions to the tech community.
 
 ---
