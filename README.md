@@ -17,11 +17,15 @@ side projects and figuring out how to make coding agents actually reliable.
 | [clean-dev-machine-cache](https://github.com/FatJohn/clean-dev-machine-cache) | Dry-run-first scripts to reclaim disk space eaten by dev tool caches. |
 | [UnicornToolkit](https://github.com/FatJohn/UnicornToolkit) | A small C# library that makes calling HTTP APIs painless. |
 
-## 🧰 Tools I reach for
+## 🧰 What I work with
 
-- **Daily drivers:** C#, .NET, WPF, UWP, C++
-- **Comfortable with:** TypeScript, Flutter / Dart
-- **Currently learning:** React, Vue
+- **Home turf:** C#, .NET desktop (WPF, UWP), NuGet packaging
+- **Day job:** Flutter / Dart, building and maintaining our mobile apps
+- **CI/CD:** GitHub Actions, including self-hosted runners for iOS / Android builds
+  ([blog series](https://dotblogs.com.tw/FatJohn/Series?qq=GitHub%20Action), in Chinese)
+- **Web front-end:** TypeScript, Vue, React. Honestly still a beginner;
+  these days I mostly build web stuff with Claude Code
+- **Also touched:** C++
 
 ## 📫 Find me
 
