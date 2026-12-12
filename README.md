@@ -34,7 +34,7 @@ building desktop apps with WPF/UWP and, more recently, libraries like PureFlac.
 - **Web:** TypeScript. An Astro site for Suanomics, a React app for
   electricity-bill-splitter, and a Vue app for
   [where-did-i-took-photo](https://github.com/FatJohn/where-did-i-took-photo),
-  mostly built with Claude Code
+  mostly built with Claude Code and Codex
 - **Also touched:** C++
 
 ## 📫 Find me
