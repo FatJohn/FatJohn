@@ -3,9 +3,12 @@
 Senior software developer in Taipei · Former Microsoft MVP  
 打雜的工程獅，最熟的是 C#。
 
-I've spent most of my career in C# and .NET, building desktop apps with WPF/UWP
-and, more recently, libraries and tools. Lately I'm also building AI-powered
-side projects and figuring out how to make coding agents actually reliable.
+These days most of my side projects are about AI: a multi-agent LLM pipeline
+that writes a daily macro briefing for the Taiwan stock market, and a set of
+rules that makes coding agents show evidence before they say "done".
+
+C# and .NET are still what I know best. I've spent most of my career there,
+building desktop apps with WPF/UWP and, more recently, libraries like PureFlac.
 
 ## 🔨 Things I've built
 
@@ -24,10 +27,14 @@ side projects and figuring out how to make coding agents actually reliable.
 
 - **Home turf:** C#, .NET desktop (WPF, UWP), NuGet packaging
 - **Day job:** Flutter / Dart, building and maintaining our mobile apps
+- **AI / coding agents:** the multi-agent pipeline behind Suanomics, and the
+  Claude Code / Codex rules in agents-guideline
 - **CI/CD:** GitHub Actions, including self-hosted runners for iOS / Android builds
   ([blog series](https://dotblogs.com.tw/FatJohn/Series?qq=GitHub%20Action), in Chinese)
-- **Web front-end:** TypeScript, Vue, React. Honestly still a beginner;
-  these days I mostly build web stuff with Claude Code
+- **Web:** TypeScript. An Astro site for Suanomics, a React app for
+  electricity-bill-splitter, and a Vue app for
+  [where-did-i-took-photo](https://github.com/FatJohn/where-did-i-took-photo),
+  mostly built with Claude Code
 - **Also touched:** C++
 
 ## 📫 Find me
