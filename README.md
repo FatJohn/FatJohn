@@ -16,6 +16,15 @@ evidence. It seemed only fair to hold my own profile to the same standard:
 | ⏳ Pending | clean-dev-machine-cache will support Windows | [It's in the plan](https://github.com/FatJohn/clean-dev-machine-cache/blob/main/windows/README.md) |
 | ❓ Unverified | I can still write C# without asking an agent first | No rerunnable evidence found |
 
+## 🔮 Today's reading
+
+算命不如算力. Suanomics, my multi-agent LLM pipeline, writes a macro briefing before
+the market opens on every Taiwan trading day. A GitHub Action keeps the latest one here:
+
+<!-- suanomics:start -->
+> 🔮 **2026-12-30** · [美軍空襲古巴、油價受美元壓抑、AI 監管聽證排程：12/29 台股反彈但外資現貨與期貨訊號分歧](https://suanomics.everbegin.net/d/2026-12-30/)
+<!-- suanomics:end -->
+
 ## 🔨 Things I've built
 
 | Project | What it is |
