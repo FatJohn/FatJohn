@@ -30,6 +30,8 @@ def briefing_title(page, date):
     if not match:
         raise ValueError("no og:title in briefing page")
     title = " ".join(html.unescape(match.group(1)).removesuffix("｜掐指連總經").split())
+    if not title:
+        raise ValueError("empty briefing title")
     return re.sub(r"([\\`*_\[\]<>|])", r"\\\1", title)
 
 
