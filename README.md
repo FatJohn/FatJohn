@@ -22,7 +22,7 @@ evidence. It seemed only fair to hold my own profile to the same standard:
 the market opens on every Taiwan trading day. A GitHub Action keeps the latest one here:
 
 <!-- suanomics:start -->
-> 🔮 **2026-12-30** · [美軍空襲古巴、油價受美元壓抑、AI 監管聽證排程：12/29 台股反彈但外資現貨與期貨訊號分歧](https://suanomics.everbegin.net/d/2026-12-30/)
+> 🔮 **2026-12-31** · [聯準會紀要發布前夕：地緣風險未轉成供給缺口，AI 熱潮面對 2.87% 的實質利率](https://suanomics.everbegin.net/d/2026-12-31/)
 <!-- suanomics:end -->
 
 ## 🔨 Things I've built
